@@ -1,0 +1,16 @@
+title: Manjaro Feed Reader
+feeds:
+  - name: Announcements
+    url: https://forum.manjaro.org/c/announcements.rss
+  - name: Stable Updates
+    url: https://forum.manjaro.org/c/announcements/stable-updates.rss
+  - name: Testing Updates
+    url: https://forum.manjaro.org/c/announcements/testing-updates.rss
+  - name: Unstable Updates
+    url: https://forum.manjaro.org/c/announcements/unstable-updates.rss
+  - name: Releases
+    url: https://forum.manjaro.org/c/announcements/releases.rss
+  - name: Forecast
+    url: https://forecast.weather.gov/xml/current_obs/KPGV.rss
+  - name: Weather Alerts
+    url: https://www.weather.gov/rss_page.php?site_name=all
