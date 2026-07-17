@@ -14,3 +14,5 @@ feeds:
     url: https://forecast.weather.gov/xml/current_obs/KPGV.rss
   - name: Weather Alerts
     url: https://www.weather.gov/rss_page.php?site_name=all
+  - name: WRAL - weather
+    url: https://www.wral.com/news/rss/91

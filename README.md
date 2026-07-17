@@ -1,12 +1,12 @@
 # Manjaro Feed Reader
 
-A lightweight GTK-based RSS feed reader written in Python.
+A lightweight Qt6-based RSS feed reader written in Python.
 
-This app loads feeds from a simple YAML config file (`feeds.yml`) and displays the latest items in a GTK window. It is designed to work well on Linux desktops with GTK 3 installed.
+This app loads feeds from a simple YAML config file (`feeds.yml`) and displays the latest items in a Qt6 window. It is designed to work well on modern desktop environments.
 
 ## Features
 
-- GTK 3 desktop interface
+- Qt6 desktop interface
 - Configurable feed list via `feeds.yml`
 - Displays the latest feed items for a selected RSS/Atom feed
 - Opens feed entries in the default browser
@@ -16,7 +16,8 @@ This app loads feeds from a simple YAML config file (`feeds.yml`) and displays t
 
 - Python 3
 - `feedparser` Python package
-- GTK 3 / PyGObject bindings (`python3-gi` on Debian/Ubuntu, `python-gobject` on Arch/Manjaro)
+- `PyYAML` Python package
+- `PyQt6` Python package
 
 ## Installation
 
@@ -30,7 +31,7 @@ cd feed-reader-gtk
 2. Install Python dependencies:
 
 ```bash
-python3 -m pip install --user feedparser
+python3 -m pip install --user feedparser PyYAML PyQt6
 ```
 
 3. Install GTK 3 bindings if they are not already installed.
